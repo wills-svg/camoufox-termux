@@ -1,0 +1,8 @@
+{
+  "name": "impit",
+  "version": "0.14.1-local-stub",
+  "description": "Local stub for the Rust/napi package 'impit', which has no armv7 build. Upstream camoufox only imports it in ip.js (publicIp/publicIPv6); the launcher never calls those on this device.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": { ".": "./index.js" }
+}

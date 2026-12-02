@@ -1,0 +1,11 @@
+node_modules/
+*.deb
+*.zip
+debs-aarch64/
+idx/
+tmp/
+profile*/
+cache/
+last-config.json
+*.log
+values.dat
