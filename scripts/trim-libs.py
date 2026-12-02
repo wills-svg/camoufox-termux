@@ -23,7 +23,7 @@ delete everything).
 """
 import argparse, os, subprocess, sys
 
-CMF = os.environ.get("CMF") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CMF = os.environ.get("CMF") or os.path.dirname(os.path.abspath(__file__))
 DEFAULT_LIB = f"{CMF}/libtree/data/data/com.termux/files/usr/lib"
 DEFAULT_BR = f"{CMF}/tree/data/data/com.termux/files/usr/opt/camoufox"
 

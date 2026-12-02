@@ -1,6 +1,6 @@
 #!/data/data/com.termux/files/usr/bin/sh
 # One-shot proof that the whole Camoufox-on-32-bit-Android install works.
-CMF=${CMF:-$(cd "$(dirname "$0")/.." && pwd)}
+CMF=${CMF:-$(cd "$(dirname "$0")" && pwd)}
 B=$CMF/bionic64; T=$CMF/libtree/data/data/com.termux/files/usr; BR=$CMF/tree/data/data/com.termux/files/usr/opt/camoufox
 pass=0; fail=0
 chk() { if [ "$2" = 0 ]; then echo "PASS  $1"; pass=$((pass+1)); else echo "FAIL  $1"; fail=$((fail+1)); fi; }

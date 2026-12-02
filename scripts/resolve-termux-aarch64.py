@@ -7,7 +7,7 @@ downloads .debs and extracts them with dpkg-deb -x into --root.
 import argparse, os, re, subprocess, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-CMF = os.environ.get("CMF") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CMF = os.environ.get("CMF") or os.path.dirname(os.path.abspath(__file__))
 REPOS = {
     "main": ("https://packages.termux.dev/apt/termux-main", f"{CMF}/idx/main-aarch64.Packages"),
     "x11":  ("https://packages.termux.dev/apt/termux-x11",  f"{CMF}/idx/x11-aarch64.Packages"),

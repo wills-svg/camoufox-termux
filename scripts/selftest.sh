@@ -2,7 +2,7 @@
 # Prove the private aarch64 bionic runtime works, before touching Firefox.
 # Stage 1: linker64 itself.  Stage 2: a Termux aarch64 binary needing ONLY libc.so.
 # Stage 3: bash (exercises libandroid-support/readline/iconv too).
-CMF=${CMF:-$(cd "$(dirname "$0")/.." && pwd)}
+CMF=${CMF:-$(cd "$(dirname "$0")" && pwd)}
 B=$CMF/bionic64
 L=$CMF/libtree/data/data/com.termux/files/usr/lib
 # NOTE: never export LD_LIBRARY_PATH here. Bionic ignores it for these binaries,
